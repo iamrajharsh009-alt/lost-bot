@@ -42,7 +42,7 @@ jobs:
 
     env:
       # <-- apna Render URL yahan daalo
-      TARGET: https://lost-bot.onrender.com/
+      TARGET: https://lost-bot-17jz.onrender.com
       # Health path added to TARGET. Leave empty to ping TARGET as it is.
       HEALTH_PATH: /health
       # Text the response body must contain. /health returns
