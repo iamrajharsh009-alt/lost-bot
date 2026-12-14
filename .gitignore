@@ -1,0 +1,26 @@
+# dependencies
+node_modules/
+npm-debug.log*
+package-lock.json
+
+# bot runtime state (Render pe ephemeral, restart pe reset hota hai)
+state.json
+tokens.txt
+
+# secrets
+.env
+.env.*
+*.pem
+
+# temp voice notes
+*.mp3
+vn_bot*.mp3
+
+# os / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# logs
+*.log
